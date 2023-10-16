@@ -4,3 +4,5 @@
 ## Defectos
 - ### [incidencia #1](incidencia_1)
 - ### [incidencia #2](incidencia_2)
+- ### [incidencia #3](incidencia_3)
+- ### [incidencia #4](incidencia_4)
