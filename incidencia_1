@@ -1,17 +1,21 @@
-# TÍTULO
-el objetivo del título es dar una explicación bastante corta y puntual del defecto a reportar.
+# NO CARGA LOS ESTILOS DE BOOTSTRAP
 
 # COMPORTAMIENTO ESPERADO
-una descripción del comportamiento esperado para el sescenario de pruebas ejecutado.
+Deberían cargarse los estilos de bootstrap y el botón hola mundo debe 
+presentarse de color azul con letras blancas.
 
 # COMPORTAMIENTO ACTUAL
-descripción del comportamiento actual para el escenario de pruebas ejecutado.
+El botón se presenta de color marfil con letras negras
 
 # PASOS PARA REPRODUCIR DEFECTO
-secuencia de pasos que se requieren para poder reproducir el defecto. Si en la ejecución del escenario usted hizo uso de algún dato, debe detallar en los pasos, que dato uso y en donde lo uso.
+- Selecciona la sección posts
+- Presiona el botón NEW
+- Se crea un Post con cuerpo HTML
+- Se publica el Post.
+
 
 # EVIDENCIAS
-conjunto de imagenes o videos que complementan la información dada en el reporte.
+![estilos errados](incidencia_1.1.png)
 
 # CONTEXTO
 en esta sección se debe detallar el contexto en el que fue ejecutado el escenario de prueba.
